@@ -3,3 +3,5 @@
 [Example codelab](https://firebase.google.com/codelabs/firebase-get-to-know-flutter#0)
 
 [Firebase example](https://github.com/firebase/flutterfire/tree/master/packages/firebase_database/firebase_database/example)
+
+[Emulator](https://firebase.google.com/docs/emulator-suite/connect_and_prototype)
