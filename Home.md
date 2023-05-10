@@ -7,3 +7,5 @@
 [Emulator](https://firebase.google.com/docs/emulator-suite/connect_and_prototype)
 
 [Text field in flutter](https://blog.logrocket.com/the-ultimate-guide-to-text-fields-in-flutter/)
+
+[Authentication full example](https://blog.codemagic.io/flutter-web-firebase-authentication-and-google-sign-in/)
