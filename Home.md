@@ -13,3 +13,5 @@
 [Background gradient](https://flutterassets.com/how-do-you-add-a-gradient-background-color-in-flutter/#:~:text=To%20add%20a%20colour%20gradient,and%20set%20the%20gradient%20property.&text=This%20will%20create%20a%20Container,to%20yellow%20at%20the%20bottom.)
 
 [Beautiful gradient](https://codepen.io/ehtishama/pen/oedvKM)
+
+[Reset password](https://blog.logrocket.com/implementing-secure-password-reset-flutter-firebase/)
