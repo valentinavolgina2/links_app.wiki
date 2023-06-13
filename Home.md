@@ -14,6 +14,8 @@
 
 [Beautiful gradient](https://codepen.io/ehtishama/pen/oedvKM)
 
+[initState and dispose explained](https://medium.com/flutter-senior/call-super-initstate-first-call-super-dispose-last-9de47fdb932d)
+
 [Reset password](https://blog.logrocket.com/implementing-secure-password-reset-flutter-firebase/)
 
 [Realtime database rules](https://medium.com/@juliomacr/10-firebase-realtime-database-rule-templates-d4894a118a98)
