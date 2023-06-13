@@ -20,5 +20,7 @@
 
 [Realtime database rules](https://medium.com/@juliomacr/10-firebase-realtime-database-rule-templates-d4894a118a98)
 
+[Custom reset password form](https://laravelwithfirebase.blogspot.com/2020/05/chapter-14-implement-custom-firebase-auth-forgot-reset-password-template-replace-default-view-using-laravel-php.html)
+
 
 
