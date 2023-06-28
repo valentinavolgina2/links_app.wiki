@@ -22,5 +22,6 @@
 
 [Custom reset password form](https://laravelwithfirebase.blogspot.com/2020/05/chapter-14-implement-custom-firebase-auth-forgot-reset-password-template-replace-default-view-using-laravel-php.html)
 
+[Cors policy network problem](https://stackoverflow.com/questions/65653801/flutter-web-cant-load-network-image-from-another-domain)
 
 
